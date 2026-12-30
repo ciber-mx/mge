@@ -1,0 +1,6 @@
+{
+  "name": "Deskset",
+  "description": "A calm personal app launcher and workspace featuring six built-in everyday utilities and custom web shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
